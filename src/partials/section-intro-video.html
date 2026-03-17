@@ -1,0 +1,53 @@
+<section
+  class="bg-secondary-navy relative"
+  aria-labelledby="video-title"
+ 
+>
+  <div
+    class="wrapper px-5 lg:px-20 pt-20 pb-28 flex flex-col justify-start items-start gap-20"
+  >
+    <header
+      class="self-stretch flex flex-col justify-center items-center gap-10"
+    >
+      {{> label title="Our Introduction" class="label-solid-dark-orange" }}
+      <div
+        class="self-stretch flex flex-col justify-end items-center gap-6 text-center"
+      >
+        <h2
+          id="video-title"
+          class="self-stretch text-center justify-start text-white text-4xl lg:text-5xl font-medium leading-tight"
+        >
+          See How We Build
+        </h2>
+        <p
+          class="self-stretch text-center justify-start text-base-white-background text-lg font-normal leading-relaxed"
+        >
+          Watch our story unfold from blueprints to reality, and the passion
+          behind every brick.
+        </p>
+      </div>
+    </header>
+    <div class="w-full">
+      <div class="plyr__video-embed" id="player" aria-labelledby="video-title">
+        <iframe
+          src="https://www.youtube.com/embed/nIOUg5TV5Uc?si=BoAYeBc3Rzc2ZB-S"
+          title="BrickNet Construction Company Introduction Video"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          aria-describedby="video-description"
+        ></iframe>
+      </div>
+      <div id="video-description" class="sr-only">
+        A video showcasing BrickNet's construction projects, team, and building
+        process from blueprints to completed structures.
+      </div>
+    </div>
+    {{!--
+    <div class="self-stretch flex justify-start items-start gap-10">
+      <div class="aspect-[128/52] w-full h-full relative bg-amber-500"></div>
+    </div>
+    --}}
+  </div>
+</section>

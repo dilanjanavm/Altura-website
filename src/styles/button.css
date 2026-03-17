@@ -1,0 +1,21 @@
+.btn {
+  @apply disabled:opacity-70 disabled:pointer-events-none cursor-pointer transition-all duration-200 px-6 py-3.5 flex justify-start items-center gap-3 text-center text-base font-medium leading-relaxed hover:shadow-2xl;
+  .btn-icon {
+    @apply transition-all duration-300 transform-gpu ease-in-out group-hover:translate-x-2;
+  }
+}
+.btn-solid-dark {
+  @apply bg-secondary-navy text-base-white hover:bg-primary-orange;
+}
+.btn-solid-white {
+  @apply bg-base-white text-secondary-navy hover:bg-secondary-navy hover:text-base-white;
+}
+.btn-solid-orange {
+  @apply bg-primary-orange text-base-white hover:bg-secondary-navy;
+}
+.btn-outline-dark {
+  @apply border-[0.50px] border-secondary-navy text-secondary-navy hover:bg-secondary-navy hover:text-base-white;
+}
+.btn-outline-white {
+  @apply border-[0.50px] border-base-white text-base-white hover:bg-primary-orange hover:border-primary-orange;
+}

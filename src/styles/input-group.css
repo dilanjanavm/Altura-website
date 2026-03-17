@@ -1,0 +1,24 @@
+.input-group {
+  label {
+    @apply justify-start text-secondary-navy text-base font-semibold leading-tight;
+  }
+  input,
+  select,
+  textarea {
+    @apply disabled:opacity-70 disabled:pointer-events-none self-stretch px-4 py-3 outline-[0.50px] outline-offset-[-0.50px] outline-base-grey-stroke bg-base-white text-base font-normal leading-tight placeholder:text-base-grey-stroke focus:outline-2 focus:outline-primary-orange focus:outline-offset-0;
+  }
+  select {
+    @apply relative cursor-pointer appearance-none pr-6;
+  }
+  .input-select-wrapper {
+    &::after {
+      @apply content-[''] right-3 top-1/2 -translate-y-1/2 bg-secondary-navy w-3 h-2 z-10 absolute pointer-events-none;
+      -webkit-clip-path: path(
+        'M10.9997 1.16994C10.8123 0.983692 10.5589 0.87915 10.2947 0.87915C10.0305 0.87915 9.77707 0.983692 9.5897 1.16994L5.9997 4.70994L2.4597 1.16994C2.27234 0.983692 2.01889 0.87915 1.7547 0.87915C1.4905 0.87915 1.23705 0.983692 1.0497 1.16994C0.663946 1.55569 0.663946 2.18569 1.0497 2.57144L5.2947 6.82144C5.68045 7.20719 6.31045 7.20719 6.6962 6.82144L10.9462 2.57144C11.3319 2.18569 11.3319 1.55569 10.9462 1.16994H10.9997Z'
+      );
+      clip-path: path(
+        'M10.9997 1.16994C10.8123 0.983692 10.5589 0.87915 10.2947 0.87915C10.0305 0.87915 9.77707 0.983692 9.5897 1.16994L5.9997 4.70994L2.4597 1.16994C2.27234 0.983692 2.01889 0.87915 1.7547 0.87915C1.4905 0.87915 1.23705 0.983692 1.0497 1.16994C0.663946 1.55569 0.663946 2.18569 1.0497 2.57144L5.2947 6.82144C5.68045 7.20719 6.31045 7.20719 6.6962 6.82144L10.9462 2.57144C11.3319 2.18569 11.3319 1.55569 10.9462 1.16994H10.9997Z'
+      );
+    }
+  }
+}

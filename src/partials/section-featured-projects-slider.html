@@ -1,0 +1,98 @@
+<section
+  class="bg-secondary-navy"
+  aria-labelledby="featured-projects-title"
+ 
+>
+  <div
+    class="wrapper px-5 py-20 lg:p-20 flex flex-col justify-start items-start gap-20"
+  >
+    <div
+      class="self-stretch flex flex-col lg:flex-row justify-start items-center text-center lg:text-left lg:items-start gap-6"
+    >
+      <h2
+        class="flex-1 justify-start text-base-white text-4xl font-medium leading-tight"
+        id="featured-projects-title"
+      >
+        Featured Projects
+      </h2>
+      <p
+        class="flex-1 justify-start text-base-white-background text-lg font-normal leading-relaxed"
+      >
+        A closer look at our craftsmanship, showcasing quality in every project.
+      </p>
+    </div>
+
+    <div id="slider-featured-projects" class="swiper w-full relative">
+      <div class="swiper-wrapper w-full">
+        {{#each @root.featured-projects}}
+        <div
+          class="swiper-slide bg-secondary-navy self-stretch flex flex-col lg:flex-row justify-start lg:justify-between items-start relative gap-10 lg:gap-0"
+        >
+          <div
+            class="aspect-[35/52] lg:aspect-[15/8] w-full lg:w-[71%] relative"
+          >
+            <!-- prettier-ignore -->
+            {{> image
+            pictureClass="absolute inset-0 z-10"
+            webp1x=(concat "images/" image "@1x.webp")
+            webp2x=(concat "images/" image "@2x.webp")
+            webp3x=(concat "images/" image "@3x.webp")
+            fallback1x=(concat "images/" image "@1x.png")
+            fallback2x=(concat "images/" image "@2x.png")
+            fallback3x=(concat "images/" image "@3x.png")
+            imgClass="object-cover"
+            imgWidth="900"
+            imgHeight="480"
+            imgAlt="Modern hillside home with panoramic views"
+            isLazy=true
+          }}
+            <div
+              class="absolute inset-0 z-20 px-4 py-6 lg:p-6 bg-gradient-to-t from-black/50 from-[17%] to-black/0 flex flex-col justify-end items-start text-white text-base font-normal leading-relaxed [text-shadow:_0px_4px_4px_rgb(0_0_0_/_0.50)]"
+            >
+              {{ caption }}
+            </div>
+          </div>
+          <div
+            class="w-full lg:w-[26%] flex flex-col justify-start items-center"
+          >
+            <div
+              class="self-stretch flex flex-col justify-center items-center lg:items-start gap-10"
+            >
+              {{> label class="label-outline-white" title=label }}
+              <div
+                class="self-stretch flex flex-col justify-center items-center text-center lg:text-left lg:items-start gap-1.5"
+              >
+                <h3
+                  class="self-stretch justify-center line-clamp-2 text-base-white text-2xl font-medium leading-tight"
+                >
+                  {{ title }}
+                </h3>
+                <p
+                  class="self-stretch justify-center text-base-grey-stroke text-base font-normal leading-relaxed"
+                >
+                  {{ year }}
+                </p>
+                <p
+                  class="self-stretch justify-center text-base-grey-stroke text-base font-normal leading-relaxed"
+                >
+                  {{ subtitle }}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        {{/each}}
+      </div>
+      <nav
+        class="mt-20 lg:mt-0 lg:absolute right-0 bottom-0 z-10 w-full lg:w-[26%]"
+        aria-label="Project navigation"
+       
+      >
+        <div
+          id="slider-pagination-featured-projects"
+          class="flex justify-start items-center gap-3"
+        ></div>
+      </nav>
+    </div>
+  </div>
+</section>

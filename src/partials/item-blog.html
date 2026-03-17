@@ -1,0 +1,65 @@
+<article
+  class="w-full flex flex-col justify-start items-start gap-6 pb-8 {{#if withBorder}} border-b-[0.80px] border-base-grey-stroke{{/if}}"
+ 
+>
+  <!-- prettier-ignore -->
+  {{#if imageCover}}
+  <a
+    href="project-details.html"
+    class="hover:opacity-50 transition-opacity w-full"
+    aria-label="Read full article"
+  >
+    {{> image pictureClass="w-full block aspect-[35/28] lg:aspect-[15/7]"
+    webp1x=(concat "images/" imageCover "@1x.webp") webp2x=(concat "images/"
+    imageCover "@2x.webp") webp3x=(concat "images/" imageCover "@3x.webp")
+    fallback1x=(concat "images/" imageCover "@1x.png") fallback2x=(concat
+    "images/" imageCover "@2x.png") fallback3x=(concat "images/" imageCover
+    "@3x.png") imgClass="object-cover" imgWidth="auto" imgHeight="auto"
+    imgAlt="Blog article cover image" }}
+  </a>
+  {{/if}}
+  <div class="self-stretch flex justify-between items-center">
+    <a
+      href="project-details.html"
+      class="hover:opacity-50 transition-opacity"
+      aria-label="View articles in {{ tag }} category"
+    >
+      {{> label title=tag class="label-outline-dark" }}
+    </a>
+    <time
+      class="justify-start text-base-grey text-lg font-normal leading-relaxed pl-5"
+      datetime="{{ date }}"
+    >
+      {{ date }}
+    </time>
+  </div>
+  <a
+    href="project-details.html"
+    class="self-stretch flex flex-col justify-start items-start hover:opacity-50 transition-opacity"
+    aria-label="Read article: {{ title }}"
+  >
+    <h3
+      class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-snug"
+    >
+      {{ title }}
+    </h3>
+  </a>
+  <div class="self-stretch inline-flex justify-start items-center gap-3">
+    <a
+      href="project-details.html"
+      class="justify-start text-secondary-navy text-lg font-medium leading-tight hover:opacity-50 transition-opacity"
+      aria-label="View articles by {{ author }}"
+    >
+      {{ author }}
+    </a>
+    <span
+      class="bg-primary-orange size-3 rounded-full block"
+      aria-hidden="true"
+    ></span>
+    <span
+      class="justify-start text-base-grey text-lg font-normal leading-tight"
+    >
+      {{ readingTime }}
+    </span>
+  </div>
+</article>

@@ -1,0 +1,71 @@
+/* default border color */
+/* @layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+} */
+
+/* customise container utility */
+/* @utility container {
+  margin-inline: auto;
+  @apply ps-4 pe-4 sm:ps-6 sm:pe-6 md:ps-8 md:pe-8;
+} */
+
+/* You may want to tweak this, this gives top and bottom padding to each section container */
+/* .container:not(header .container) {
+  @apply py-24; */
+/* } */
+
+@theme {
+  /* how to customise default font stack */
+  --font-sans: 'Inter', sans-serif;
+
+  /* example of how to customise default color palette */
+  --color-primary-tp-light-orange: #fff6f2;
+  --color-primary-light-orange: #ffe1d5;
+  --color-primary-orange: #fb4d17;
+  --color-secondary-light-navy: #698996;
+  --color-secondary-navy: #222e3c;
+  --color-base-white: #ffffff;
+  --color-base-white-background: #eeeeee;
+  --color-base-grey-stroke: #c8c8c8;
+  --color-base-grey: #616161;
+  --color-base-black: #111111;
+
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.5rem;
+  --text-4xl: 3.5rem;
+  --text-5xl: 5rem;
+}
+
+/* dark mode styling example - uncomment if you want to use dark mode */
+/* @media (prefers-color-scheme: dark) {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-800, currentColor);
+  }
+} */
+
+/* example of how to customise the typography plugin settings */
+/* .prose-gray {
+  --tw-prose-headings: var(--color-white);
+  --tw-prose-body: var(--color-body);
+
+  h1 {
+    @apply text-7xl lg:text-8xl mb-0;
+  }
+
+  h2 {
+    @apply text-6xl m-0;
+  }
+} */

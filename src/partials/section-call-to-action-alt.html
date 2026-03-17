@@ -1,0 +1,41 @@
+<section
+  data-variant="v2"
+  data-version="dekstop"
+  class="bg-primary-light-orange relative"
+  aria-labelledby="cta-title"
+ 
+>
+  <div class="wrapper flex flex-col lg:flex-row justify-start items-start">
+    <div
+      class="px-5 py-20 lg:p-20 w-full lg:w-1/2 flex flex-col justify-center items-start gap-10"
+    >
+      <div class="self-stretch flex flex-col justify-start items-start gap-6">
+        <h2
+          id="cta-title"
+          class="self-stretch justify-start text-secondary-navy text-4xl font-medium leading-tight"
+        >
+          Find the Right Service for Your Build
+        </h2>
+        <p
+          class="self-stretch justify-start text-secondary-navy text-lg font-normal leading-relaxed"
+        >
+          Explore our construction services for new homes, resident, expansions,
+          and renovations.
+        </p>
+      </div>
+      {{> button class="btn-solid-dark" href="projects.html" title="View All
+      Projects" }}
+    </div>
+
+    {{> image pictureClass="lg:absolute z-10 top-0 right-0 bottom-0
+    aspect-square lg:aspect-auto lg:w-1/2"
+    webp1x="images/picture-minihero@1x.webp"
+    webp2x="images/picture-minihero@2x.webp"
+    webp3x="images/picture-minihero@2x.webp"
+    fallback1x="images/picture-minihero@1x.jpg"
+    fallback2x="images/picture-minihero@2x.jpg"
+    fallback3x="images/picture-minihero@2x.jpg" imgClass="object-cover"
+    imgWidth="720" imgHeight="486" imgAlt="Modern city skyline with
+    architectural structures" }}
+  </div>
+</section>

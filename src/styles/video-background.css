@@ -1,0 +1,83 @@
+/* Video Background Styles */
+
+/* Ensure video container takes full height and width */
+.video-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+/* Styles for when video fails to load */
+.video-error .video-background {
+  opacity: 0;
+}
+
+/* Ensure fallback image is properly positioned */
+.video-background img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none; /* Hidden by default, shown when error occurs */
+}
+
+.video-error .video-background img {
+  display: block;
+  z-index: 1;
+}
+
+/* Style the video element */
+.video-background {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translateX(-50%) translateY(-50%);
+  object-fit: cover;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .video-background {
+    /* Ensure mobile video displays properly */
+    height: 100%;
+    width: 100%;
+    object-position: center;
+  }
+}
+
+/* Ensure proper aspect ratio maintenance */
+@media (min-aspect-ratio: 16/9) {
+  .video-background {
+    /* Handle wider screens */
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-aspect-ratio: 16/9) {
+  .video-background {
+    /* Handle taller screens */
+    width: auto;
+    height: 100%;
+  }
+}
+
+/* Overlay styles for better text readability */
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Adjust opacity as needed */
+}

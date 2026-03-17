@@ -1,0 +1,63 @@
+<section
+  class="section-white"
+  aria-labelledby="related-projects-title"
+ 
+>
+  <div
+    class="wrapper self-stretch px-5 lg:px-20 pt-10 lg:pt-20 pb-28 flex flex-col justify-start items-start gap-16"
+  >
+    <h2
+      id="related-projects-title"
+      class="self-stretch text-center justify-start text-secondary-navy text-4xl font-medium leading-tight"
+    >
+      Related Projects
+    </h2>
+    <div
+      class="self-stretch grid grid-cols-1 lg:grid-cols-3 gap-10"
+     
+      aria-label="Related projects list"
+    >
+      {{#each @root.related-projects }}
+      <article
+        data-aos="fade-up"
+        data-aos-delay="{{@index}}00"
+        class="flex flex-col justify-start items-center gap-6"
+       
+      >
+        {{> image pictureClass="w-full block aspect-square relative"
+        webp1x=(concat "images/" imageCover "@1x.webp") webp2x=(concat "images/"
+        imageCover "@2x.webp") webp3x=(concat "images/" imageCover "@3x.webp")
+        fallback1x=(concat "images/" imageCover "@1x.png") fallback2x=(concat
+        "images/" imageCover "@2x.png") fallback3x=(concat "images/" imageCover
+        "@3x.png") imgClass="object-cover absolute inset-0 z-10" imgWidth="auto"
+        imgHeight="auto" imgAlt="Blog article cover image" }}
+        <div class="self-stretch flex flex-col justify-start items-start gap-6">
+          <h3
+            class="self-stretch justify-start text-secondary-navy text-2xl font-medium leading-tight"
+          >
+            {{ title }}
+          </h3>
+          <div
+            class="self-stretch flex flex-wrap gap-5 justify-between items-center"
+          >
+            {{> label title=type class="label-outline-dark" }}
+            <a
+              href="project-details.html"
+              data-icon="true"
+              data-size="large"
+              data-variant="link"
+              class="flex transition-all group hover:text-secondary-navy justify-start items-center gap-3 text-center text-primary-orange text-base font-medium leading-relaxed"
+            >
+              See Details
+              <i
+                class="ph ph-arrow-right text-lg transition-all transform-gpu duration-300 ease-in-out group-hover:translate-x-2"
+                aria-hidden="true"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </article>
+      {{/each }}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,77 @@
+.header {
+  @apply w-full absolute top-0 right-0 left-0 z-40;
+  .header-wrapper {
+    @apply max-w-[1440px] mx-auto w-full flex justify-between items-center px-5 py-8 lg:px-20 lg:py-8 lg:gap-4;
+  }
+  .logo-link {
+    @apply hover:opacity-50 transition-opacity block;
+    .logo-white {
+      @apply block;
+    }
+    .logo-color {
+      @apply hidden;
+    }
+  }
+  nav {
+    @apply bg-white/30 rounded-full outline-1 outline-offset-[-1px] outline-white/30 backdrop-blur-[20px]  justify-center items-center hidden lg:flex;
+    ul {
+      @apply flex justify-center items-center;
+    }
+    li {
+      @apply overflow-hidden transition-all hover:bg-primary-orange/10 duration-300 after:scale-x-0 hover:after:scale-100 first:rounded-l-full last:rounded-r-full relative after:transition-all after:transform-gpu after:duration-300 after:ease-in-out after:h-px after:absolute after:left-0 after:right-0 after:bottom-0 after:z-10 after:bg-primary-orange;
+    }
+    a {
+      @apply relative flex px-[30px] group-first:pl-10 group-first:rounded-l-full group-last:rounded-r-full group-last:pr-10 pt-2.5 pb-3 text-center justify-start text-white text-base leading-relaxed;
+      /* @apply group-hover:text-primary-orange transition-colors; */
+      &.active {
+        @apply font-medium;
+      }
+    }
+  }
+  .btn-cta {
+    @apply hidden relative lg:flex w-40 px-6 py-3.5 border-b-[0.80px] text-center text-white text-base font-medium leading-relaxed border-white justify-center items-center gap-3;
+    @apply transition-all duration-300 after:transition-all after:transform-gpu after:duration-300 after:ease-in-out after:scale-x-0 after:h-px after:absolute after:left-0 after:right-0 after:-bottom-px after:z-10 after:bg-primary-orange;
+    @apply hover:bg-primary-orange/5 hover:after:scale-x-100;
+  }
+  .btn-toggle-menu-mobile {
+    @apply cursor-pointer flex items-center justify-center w-8 h-8 hover:opacity-50 transition-opacity text-base-white lg:hidden;
+  }
+  &.is-white {
+    .logo-link {
+      .logo-white {
+        @apply hidden;
+      }
+      .logo-color {
+        @apply block;
+      }
+    }
+    nav {
+      @apply bg-transparent rounded-none outline-none backdrop-blur-none;
+      ul {
+        @apply flex justify-center items-center;
+      }
+      li {
+        @apply first:rounded-l-none last:rounded-r-none;
+      }
+      a {
+        @apply flex px-[40px] group-first:pl-[40px] group-first:rounded-l-none group-last:rounded-r-none group-last:pr-[40px] text-base-grey text-base;
+        @apply group-hover:text-primary-orange transition-colors;
+        &.active {
+          @apply text-secondary-navy;
+        }
+      }
+    }
+    .btn-cta {
+      @apply text-secondary-navy border-secondary-navy hover:text-primary-orange;
+    }
+    .btn-toggle-menu-mobile {
+      @apply text-secondary-navy;
+    }
+  }
+  &.scrolled {
+    @apply fixed! shadow-[0px_4px_12px_0px_rgba(0,0,0,0.10)] bg-white/85 backdrop-blur-md;
+    .header-wrapper {
+      @apply py-4;
+    }
+  }
+}

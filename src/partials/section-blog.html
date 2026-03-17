@@ -1,0 +1,41 @@
+<section class="section-white" aria-labelledby="blog-title">
+  <div
+    class="wrapper self-stretch px-5 pt-10 py-20 lg:px-20 lg:pt-20 lg:pb-28 flex flex-col justify-center items-center gap-20"
+  >
+    <div class="self-stretch flex flex-col justify-center items-center gap-10">
+      {{> label title="Blog" class="label-solid-orange" }}
+      <div class="self-stretch flex flex-col justify-center items-center gap-6">
+        <h2
+          class="self-stretch text-center justify-start text-base-black text-4xl font-medium leading-tight"
+          id="blog-title"
+        >
+          Insights & Updates
+        </h2>
+        <p
+          class="self-stretch text-center justify-start text-base-grey text-lg font-normal leading-relaxed"
+        >
+          Explore trends, tips, and inspiration in construction
+        </p>
+      </div>
+    </div>
+    <ul
+      class="self-stretch flex flex-col lg:flex-row justify-start items-start gap-20 list-none p-0 m-0"
+      aria-label="Blog articles"
+    >
+      <li class="flex-1 flex flex-col justify-start items-start gap-8">
+        {{>item-blog imageCover="picture-blog-01" tag="Client Guide" date="July
+        10, 2025" title="Choosing the Right Contractor for Your Project"
+        author="Albert Sandy" readingTime="10 minutes reading" withBorder=false
+        }}
+      </li>
+      <li class="flex-1 flex flex-col justify-start items-start gap-8">
+        {{>item-blog tag="Construction Tips" date="May 21, 2025" title="How to
+        Plan Your Commercial Build Effectively and Efficiently" author="Albert
+        Sandy" readingTime="5 minutes reading" withBorder=true }} {{>item-blog
+        tag="Green Building" date="March 18, 2025" title="Why Sustainable and
+        Efficient Building Matters in 2025" author="Jordy Alba" readingTime="7
+        minutes reading" withBorder=true }}
+      </li>
+    </ul>
+  </div>
+</section>

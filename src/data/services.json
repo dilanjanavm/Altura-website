@@ -1,0 +1,38 @@
+[
+  {
+    "label": "01",
+    "title": "General Contracting",
+    "subtitle": "End-to-end management for seamless project execution, ensuring timely delivery and high-quality.",
+    "image_name": "picture-01"
+  },
+  {
+    "label": "02",
+    "title": "Residential Construction",
+    "subtitle": "Homes that stand the test of time, built with precision, comfort, and durability in mind.",
+    "image_name": "picture-02"
+  },
+  {
+    "label": "03",
+    "title": "Commercial Construction",
+    "subtitle": "Scalable infrastructure built for business, designed to meet operational and growth needs.",
+    "image_name": "picture-03"
+  },
+  {
+    "label": "04",
+    "title": "Renovation & Remodeling",
+    "subtitle": "Modernize spaces with expert craftsmanship, transforming interiors into functional and stylish.",
+    "image_name": "picture-04"
+  },
+  {
+    "label": "05",
+    "title": "Architectural Planning",
+    "subtitle": "Smart, functional, and aesthetic design planning that maximizes space and enhances the experience.",
+    "image_name": "picture-05"
+  },
+  {
+    "label": "06",
+    "title": "Site Management",
+    "subtitle": "Safe and efficient oversight from start to finish, ensuring smooth adherence to project goals.",
+    "image_name": "picture-06"
+  }
+]

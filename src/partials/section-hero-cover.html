@@ -1,0 +1,23 @@
+<section
+  class="self-stretch flex flex-col justify-start items-start overflow-hidden"
+  aria-label="Hero section"
+ 
+>
+  {{> header isWhite=true currentPageUrl=currentPageUrl }}
+  <!-- prettier-ignore -->
+  {{> hero-title
+  title="More Than Builders — We’re Your Construction Partners" subtitle="Learn what drives our team and how we turn visions into lasting structures." tagline="About Us" isDark=false }}
+  {{> image
+    pictureClass="w-full h-[600px] -mt-8 lg:-mt-6"
+    webp1x="images/hero-02@1x.webp"
+    webp2x="images/hero-02@2x.webp"
+    webp3x="images/hero-02@2x.webp"
+    fallback1x="images/hero-02@1x.jpg"
+    fallback2x="images/hero-02@2x.jpg"
+    fallback3x="images/hero-02@2x.jpg"
+    imgClass="object-cover object-[50%_71%]"
+    imgWidth="1920"
+    imgHeight="1280"
+    imgAlt="Modern city skyline with architectural structures"
+  }}
+</section>

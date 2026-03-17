@@ -1,0 +1,18 @@
+[
+  {
+    "label": "Home",
+    "url": "home.html"
+  },
+  {
+    "label": "About",
+    "url": "about.html"
+  },
+  {
+    "label": "Projects",
+    "url": "projects.html"
+  },
+  {
+    "label": "Contact Us",
+    "url": "contact.html"
+  }
+]

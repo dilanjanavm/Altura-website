@@ -1,0 +1,42 @@
+<section class="section-white" aria-labelledby="pricing-title">
+  <div
+    class="wrapper px-5 py-10 lg:p-20 flex flex-col justify-start items-center gap-20"
+  >
+    <div class="self-stretch flex flex-col justify-center items-center gap-10">
+      {{> label title="Pricing" class="label-solid-orange" }}
+      <div class="flex flex-col justify-start items-center gap-6 px-5">
+        <h2
+          class="text-center justify-start text-secondary-navy text-4xl font-medium leading-tight"
+          id="pricing-title"
+        >
+          Transparent Pricing for Every Project
+        </h2>
+        <p
+          class="text-center justify-start text-base-grey text-lg font-normal leading-relaxed"
+        >
+          Choose a plan that fits your budget and scope
+        </p>
+      </div>
+    </div>
+    <div
+      class="self-stretch grid grid-cols-1 lg:grid-cols-3 gap-10"
+     
+      aria-label="Pricing plans"
+    >
+      <!-- prettier-ignore -->
+      {{#each @root.pricing }}
+      {{> item-pricing
+        index=@index
+        isDark=isDark
+        title=title
+        subtitle=subtitle
+        price=price
+        ctaHref=ctaHref
+        ctaText=ctaText
+        featureTitle=featureTitle
+        featureList=featureList
+      }}
+    {{/each}}
+    </div>
+  </div>
+</section>

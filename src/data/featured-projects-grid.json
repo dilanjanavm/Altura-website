@@ -1,0 +1,26 @@
+[
+  {
+    "title": "StoneCore Office Park",
+    "type": " Commercial Construction",
+    "label": "StoneCore Real Estate",
+    "location": "Austin, TX",
+    "year": "2025",
+    "imageCover": "picture-fp-00"
+  },
+  {
+    "title": "Elm Street Renovation",
+    "type": "Renovation & Remodeling",
+    "label": "City of Boulder",
+    "location": "Boulder, CO",
+    "year": "2024",
+    "imageCover": "picture-fp-01"
+  },
+  {
+    "title": "Horizon Mall Expansion",
+    "type": "Commercial Construction",
+    "label": "Horizon Property Group",
+    "location": "Phoenix, AZ",
+    "year": "2023",
+    "imageCover": "picture-fp-02"
+  }
+]

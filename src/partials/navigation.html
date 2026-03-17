@@ -1,0 +1,20 @@
+<nav
+  aria-label="Primary navigation"
+ 
+>
+  <ul>
+  {{#each @root.menu}}
+    <li class="group">
+      <a
+        href="{{ url }}"
+        class="{{#if (eq ../currentPageUrl url)}}active{{/if}} "
+        {{#if (eq ../currentPageUrl url)}}aria-current="page"{{/if}}
+       
+        aria-label="{{ label }}"
+      >
+        {{ label }}
+      </a>
+    </li>
+  {{/each}}
+  </ul>
+</nav>

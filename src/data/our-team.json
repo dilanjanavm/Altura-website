@@ -1,0 +1,32 @@
+[
+  {
+    "imagePicture": "picture-team-00",
+    "name": "Lucas Breen",
+    "position": "Founder & CEO"
+  },
+  {
+    "imagePicture": "picture-team-01",
+    "name": "Amanda Reyes",
+    "position": "Project Manager"
+  },
+  {
+    "imagePicture": "picture-team-02",
+    "name": "Jordan Kim",
+    "position": "Lead Architect"
+  },
+  {
+    "imagePicture": "picture-team-03",
+    "name": "Tariq Hassan",
+    "position": "Construction Lead"
+  },
+  {
+    "imagePicture": "picture-team-04",
+    "name": "Jordan Lowey",
+    "position": "HSE Officer"
+  },
+  {
+    "imagePicture": "picture-team-05",
+    "name": "John Andreas",
+    "position": "Structural Engineer"
+  }
+]

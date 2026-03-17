@@ -1,0 +1,67 @@
+<section class="section-white" aria-labelledby="services-title">
+  <div
+    class="wrapper self-stretch px-5 py-10 lg:px-20 lg:py-20 flex flex-col justify-start items-start gap-20"
+  >
+    <div class="self-stretch flex flex-col justify-center items-center gap-10">
+      {{> label title="Our Services" class="label-solid-orange" }}
+      <div class="self-stretch flex flex-col justify-center items-center gap-6">
+        <h2
+          class="self-stretch text-center justify-start text-secondary-navy text-4xl font-medium leading-tight"
+          id="services-title"
+        >
+          We Build Everything You Need
+        </h2>
+        <p
+          class="max-w-[850px] text-center justify-start text-base-grey text-lg font-normal leading-relaxed"
+        >
+          We provide tailored construction solutions, designed to meet your
+          needs and executed<br />with precision and expertise.
+        </p>
+      </div>
+    </div>
+    <ul
+      class="grid grid-cols-1 lg:grid-cols-3 gap-x-10 gap-y-10 lg:gap-y-20 list-none p-0"
+      aria-label="Service offerings"
+    >
+      {{#each @root.services }}
+      <li
+        data-aos="fade-up"
+        data-aos-delay="{{@index}}00"
+        class="w-full flex flex-col justify-start items-start gap-8"
+      >
+        <div
+          class="self-stretch justify-start text-primary-orange text-xl font-normal leading-tight"
+        >
+          {{ label }}
+        </div>
+        <div class="self-stretch flex flex-col justify-start items-start gap-6">
+          <h3
+            class="self-stretch justify-start text-base-black text-2xl font-medium leading-tight"
+          >
+            {{ title }}
+          </h3>
+          <p
+            class="self-stretch justify-start text-base-grey text-base font-normal leading-relaxed"
+          >
+            {{ subtitle }}
+          </p>
+        </div>
+        <!-- prettier-ignore -->
+        {{> image
+        pictureClass="self-stretch max-h-[340px] mt-auto"
+        webp1x=(concat "images/" image_name "@1x.webp")
+        webp2x=(concat "images/" image_name "@2x.webp")
+        webp3x=(concat "images/" image_name "@3x.webp")
+        fallback1x=(concat "images/" image_name "@1x.jpg")
+        fallback2x=(concat "images/" image_name "@2x.jpg")
+        fallback3x=(concat "images/" image_name "@3x.jpg")
+        imgClass="object-cover"
+        imgWidth="400"
+        imgHeight="340"
+        imgAlt=title
+      }}
+      </li>
+      {{/each }}
+    </ul>
+  </div>
+</section>

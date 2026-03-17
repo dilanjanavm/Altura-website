@@ -1,0 +1,32 @@
+[
+  {
+    "imageCover": "hero-04",
+    "title": "Oakridge Smart Home",
+    "author": "Kevin & Marissa Lake",
+    "place": "San Diego, CA",
+    "time": "June 2025",
+    "type": "Residential Construction",
+    "description": "A modern two-story smart home featuring energy-efficient systems, open-concept living, and sustainable materials. Designed for comfort and innovation, the Oakridge project reflects our commitment to blending technology with lifestyle-focused construction.",
+    "linkUrl": "project-details.html"
+  },
+  {
+    "imageCover": "hero-02",
+    "title": "Riverfront Commercial Plaza",
+    "author": "Michael Chen & Associates",
+    "place": "Portland, OR",
+    "time": "September 2025",
+    "type": "Commercial Development",
+    "description": "An innovative mixed-use commercial plaza featuring sustainable architecture, riverside dining venues, and premium office spaces. This project seamlessly integrates urban functionality with natural surroundings, creating a vibrant community hub.",
+    "linkUrl": "project-details.html"
+  },
+  {
+    "imageCover": "hero-03",
+    "title": "Mountain View Residences",
+    "author": "Sarah Williams Design Group",
+    "place": "Denver, CO",
+    "time": "March 2026",
+    "type": "Multi-Family Housing",
+    "description": "A luxury apartment complex featuring panoramic mountain views, state-of-the-art amenities, and eco-friendly design elements. This development combines modern living with natural beauty, offering residents an unparalleled living experience.",
+    "linkUrl": "project-details.html"
+  }
+]

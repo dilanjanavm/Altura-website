@@ -1,0 +1,50 @@
+<header
+  id="header"
+  class="header {{#if isWhite }} is-white {{/if }}"
+  aria-label="Site header"
+>
+  <div class="header-wrapper">
+    <a href="/" class="logo-link" aria-label="Bricknet - Return to homepage">
+      <picture>
+        <source srcset="images/logo-white.svg" type="image/svg+xml" />
+        <img
+          src="images/logo-white@1x.png"
+          srcset="images/logo-white@1x.png 1x, images/logo-white@2x.png 2x"
+          alt="Bricknet Logo"
+          class="logo-white"
+          width="164"
+          height="32"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </picture>
+      <picture>
+        <source srcset="images/logo-color.svg" type="image/svg+xml" />
+        <img
+          src="images/logo-color@1x.png"
+          srcset="images/logo-color@1x.png 1x, images/logo-color@2x.png 2x"
+          alt="Bricknet Logo"
+          class="logo-color"
+          width="164"
+          height="32"
+          decoding="async"
+          fetchpriority="high"
+        />
+      </picture>
+    </a>
+    {{> navigation currentPageUrl=currentPageUrl }}
+    <a href="contact.html" class="btn-cta" aria-label="Contact us for a quote">
+      Let's Talk!
+    </a>
+    <button
+      id="btn-toggle-menu-mobile"
+      type="button"
+      class="btn-toggle-menu-mobile"
+      aria-label="Open mobile menu"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+    >
+      <i class="ph ph-list text-2xl" aria-hidden="true"></i>
+    </button>
+  </div>
+</header>

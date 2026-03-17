@@ -1,0 +1,65 @@
+<section class="bg-base-white" aria-labelledby="project-title">
+  <div class="wrapper self-stretch flex flex-col justify-start items-start">
+    {{> header isWhite=true currentPageUrl=currentPageUrl }}
+    <div
+      class="mt-[80px] lg:mt-[118px] self-stretch px-5 lg:px-20 pt-20 pb-10 flex flex-col justify-start items-center gap-10"
+    >
+      <div
+        class="self-stretch flex flex-col lg:flex-row justify-center items-end gap-6"
+      >
+        <h1
+          id="project-title"
+          data-aos="fade-right"
+          class="flex-1 justify-start text-secondary-navy text-4xl font-medium leading-tight"
+        >
+          Oakridge Smart Home
+        </h1>
+        <p
+          data-aos="fade-left"
+          class="flex-1 justify-start text-base-grey text-lg font-normal leading-relaxed"
+        >
+          Oakridge Smart Home in San Diego combines smart and clean technology,
+          sustainable materials, and redefining modern living.
+        </p>
+      </div>
+      <!-- prettier-ignore -->
+      <div data-aos="fade-up" class="w-full">
+    {{> image
+      pictureClass="block aspect-[35/50] lg:aspect-[128/50] w-full relative"
+      webp1x="images/hero-05@1x.webp"
+      webp2x="images/hero-05@2x.webp"
+      webp3x="images/hero-05@2x.webp"
+      fallback1x="images/hero-05@1x.jpg"
+      fallback2x="images/hero-05@2x.jpg"
+      fallback3x="images/hero-05@2x.jpg"
+      imgClass="object-cover absolute inset-0 z-10 object-[0%_50%] lg:object-center"
+      imgWidth="1280"
+      imgHeight="500"
+      imgAlt="Modern city skyline with architectural structures"
+    }}
+    </div>
+      <div
+        class="self-stretch pb-10 border-b border-base-grey-stroke flex flex-col lg:flex-row gap-y-10 justify-between items-start"
+      >
+        {{#each @root.project-details}}
+        <article
+          data-aos="fade-up"
+          data-aos-delay="{{@index}}00"
+          class="w-auto flex flex-col justify-between items-start gap-2"
+        >
+          <h2
+            class="justify-start text-secondary-navy text-xl font-semibold leading-relaxed"
+          >
+            {{ title }}
+          </h2>
+          <p
+            class="justify-start text-base-grey text-lg font-normal leading-relaxed"
+          >
+            {{ subtitle }}
+          </p>
+        </article>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+</section>

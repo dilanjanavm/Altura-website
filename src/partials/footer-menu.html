@@ -1,0 +1,17 @@
+<nav class="flex flex-col justify-start items-center lg:items-start gap-8" aria-labelledby="footer-menu-{{ title }}">
+  <h3 class="justify-start text-base-white text-2xl lg:text-xl font-medium leading-tight" id="footer-menu-{{ title }}">
+    {{ title }}
+  </h3>
+  <ul class="flex flex-col justify-start items-center lg:items-start gap-4">
+    {{#each footerMenu}}
+    <li
+      class="justify-start text-xl lg:text-base leading-tight {{#if (eq ../currentPageUrl href)}}text-base-white font-semibold {{else}} text-base-grey-stroke font-normal {{/if}} "
+     
+    >
+      <a href="{{ href }}" target="{{target}}" class="hover:opacity-50 transition-opacity" {{#if isActive}}aria-current="page"{{/if}}>
+        {{ label }}
+      </a>
+    </li>
+    {{/each}}
+  </ul>
+</nav>

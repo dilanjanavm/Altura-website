@@ -1,0 +1,64 @@
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Bricknet - Building Your Vision from the Ground Up. Professional construction services with unmatched quality and expertise."
+  />
+  <meta
+    name="keywords"
+    content="construction, building, architecture, renovation, remodeling, general contracting"
+  />
+  <meta name="author" content="Bricknet" />
+  <meta name="robots" content="index, follow" />
+  {{> favicon-meta }}
+
+  <!-- Page Title. It is passed in as the title prop when you call the partial -->
+  <title>
+    {{#if title}}{{ title }}{{else}}Bricknet - Professional Construction
+    Services{{/if}}
+  </title>
+
+  <!-- Custom Font. Update/remove this if you want to use a different font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Icon - using phosphor icons library for modern, customizable icons (https://github.com/phosphor-icons/web) -->
+  <!--
+  <link
+    rel="stylesheet"
+    type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/duotone/style.css"
+  />
+  -->
+  <link
+    rel="stylesheet"
+    type="text/css"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"
+  />
+
+  <!-- Third-party package stylesheets -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/plyr@3.8.3/dist/plyr.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/toastify-js@1.12.0/src/toastify.min.css"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/css/custom.css" />
+  <link rel="stylesheet" href='{{resolve-from-root "../styles/main.css"}}' />
+</head>

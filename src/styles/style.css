@@ -1,0 +1,17 @@
+.section-white {
+  @apply bg-base-white -mt-px;
+}
+.wrapper {
+  @apply max-w-[1440px] mx-auto w-full overflow-hidden;
+}
+.prose-custom {
+  @apply prose prose-neutral prose-headings:first:mt-0 w-full max-w-none prose-p:text-base-grey prose-headings:font-medium prose-headings:text-secondary-navy prose-headings:leading-tight prose-headings:text-3xl prose-headings:mb-6 prose-img:w-full prose-figure:my-20 prose-h4:text-lg prose-h4:mb-2 prose-h5:text-lg prose-h5:mb-2 prose-h6:text-lg prose-h6:mb-2 prose-li:list-image-[url(/images/icon-disc.svg)] prose-ul:pl-4 prose-li:pl-3.5 prose-blockquote:border-none prose-blockquote:prose-p:text-xl prose-blockquote:prose-p:font-normal prose-blockquote:p-8 prose-blockquote:bg-primary-light-orange prose-blockquote:prose-p:text-secondary-navy prose-blockquote:mt-20 prose-blockquote:prose-p:m-0 prose-blockquote:prose-p:leading-snug prose-blockquote:prose-p:mb-9;
+  blockquote {
+    footer {
+      @apply mt-3 font-normal text-xl text-base-grey not-italic;
+      cite {
+        @apply font-semibold text-2xl text-secondary-navy not-italic;
+      }
+    }
+  }
+}

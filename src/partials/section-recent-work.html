@@ -1,0 +1,137 @@
+<section
+  class="section-white"
+  aria-labelledby="recent-work-title"
+ 
+>
+  <div
+    class="wrapper self-stretch px-5 lg:px-20 pt-5 lg:pt-20 pb-28 flex flex-col justify-start items-center lg:items-start gap-10"
+  >
+    <header data-aos="fade-up">
+      {{> label title="Our Recent Work" class="label-solid-orange"
+      id="recent-work-title" }}
+    </header>
+    <div
+      data-aos="fade-up"
+      id="slider-recent-works"
+      class="swiper w-full relative"
+    >
+      <div class="swiper-wrapper w-full">
+        {{#each @root.recent-works }}
+        <article
+          class="swiper-slide bg-base-white self-stretch flex flex-col justify-start items-start gap-6"
+        >
+          <div
+            class="self-stretch flex flex-col lg:flex-row justify-between items-start gap-4"
+          >
+            <h2
+              class="flex-1 justify-start text-secondary-navy text-center lg:text-left text-3xl font-medium leading-tight"
+            >
+              {{ title }}
+            </h2>
+            <div
+              class="flex w-full lg:w-auto flex-col lg:flex-row justify-start items-center gap-4 mt-4"
+            >
+              <p
+                class="justify-start text-secondary-navy text-lg font-medium leading-tight"
+              >
+                {{ author }}
+              </p>
+              <span
+                class="size-3 bg-primary-orange rounded-full shrink-0 hidden lg:block"
+              ></span>
+              <div class="flex justify-start items-center gap-4">
+                <p
+                  class="justify-start text-base-grey text-lg font-normal leading-tight"
+                >
+                  {{ place }}
+                </p>
+                <span
+                  class="block size-3 bg-primary-orange rounded-full shrink-0"
+                ></span>
+                <p
+                  class="justify-start text-base-grey text-lg font-normal leading-tight"
+                >
+                  {{ time }}
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- prettier-ignore -->
+          {{> image
+            pictureClass="w-full aspect-[35/50] lg:aspect-[64/25] relative"
+            webp1x=(concat "images/" imageCover "@1x.webp")
+            webp2x=(concat "images/" imageCover "@2x.webp")
+            webp3x=(concat "images/" imageCover "@3x.webp")
+            fallback1x=(concat "images/" imageCover "@1x.png")
+            fallback2x=(concat "images/" imageCover "@2x.png")
+            fallback3x=(concat "images/" imageCover "@3x.png")
+            imgClass="object-cover absolute z-10 inset-0"
+            imgWidth="1280"
+            imgHeight="500"
+            imgAlt=title
+            isLazy=true
+          }}
+          <div
+            class="self-stretch flex flex-col justify-end items-center lg:items-start gap-4"
+          >
+            {{> label title=type class="label-outline-dark" }}
+            <div
+              class="flex flex-col lg:flex-row justify-start items-center lg:items-start gap-10"
+            >
+              <p
+                class="w-full flex-1 self-stretch justify-start text-center lg:text-left text-base-grey text-base font-normal leading-relaxed"
+              >
+                {{ description }}
+              </p>
+              {{> button class="btn-outline-dark" href=linkUrl title="See
+              Details" }}
+            </div>
+          </div>
+        </article>
+        {{/each }}
+      </div>
+    </div>
+    <nav
+      id="slider-pagination-recent-works"
+      class="self-stretch flex justify-center items-center gap-3"
+      aria-label="Testimonial pagination"
+    ></nav>
+    {{!--
+    <div class="self-stretch inline-flex justify-center items-center gap-3">
+      <div data-svg-wrapper>
+        <svg
+          width="40"
+          height="4"
+          viewBox="0 0 40 4"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <rect width="40" height="4" fill="#FB4D17" />
+        </svg>
+      </div>
+      <div data-svg-wrapper>
+        <svg
+          width="24"
+          height="4"
+          viewBox="0 0 24 4"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <rect width="24" height="4" fill="#C8C8C8" />
+        </svg>
+      </div>
+      <div data-svg-wrapper>
+        <svg
+          width="24"
+          height="4"
+          viewBox="0 0 24 4"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <rect width="24" height="4" fill="#C8C8C8" />
+        </svg>
+      </div>
+    </div>
+    --}}
+  </div>
+</section>
