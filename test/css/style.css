@@ -1,0 +1,84 @@
+.video-section-altura {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.video-section-altura video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Custom Image Carousel Styles */
+.customCarasoul {
+  width: 100%;
+  height: 100%;
+}
+.carasoul-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0) 60%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 60px;
+  pointer-events: none;
+}
+.custom-carasoul-title {
+  color: #ffffff;
+  font-size: 3rem;
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+.custom-carasoul-desc {
+  color: #eaeaea;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  margin-bottom: 24px;
+  max-width: 600px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+.custom-carasoul-pagination {
+  position: static !important;
+  display: flex;
+  gap: 8px;
+  pointer-events: auto;
+}
+.custom-carasoul-pagination .swiper-pagination-bullet {
+  width: 24px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.4);
+  opacity: 1;
+  border-radius: 2px;
+  margin: 0 !important;
+  transition: all 0.3s ease;
+}
+.custom-carasoul-pagination .swiper-pagination-bullet-active {
+  background: #ff471a; /* Orange active indicator */
+  width: 32px;
+}
+
+@media (min-width: 1024px) {
+  .carasoul-overlay {
+    padding-bottom: 80px;
+  }
+  .custom-carasoul-title {
+    font-size: 4rem;
+  }
+}
+
