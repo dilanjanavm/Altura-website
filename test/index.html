@@ -144,7 +144,7 @@
   </div>
   <!-- prettier-ignore -->
   <main id="main-content">
-    <section class="flex flex-col justify-start items-start relative pb-10 bg-cover bg-center bg-no-repeat"
+    <section id="hero" class="flex flex-col justify-start items-start relative pb-10 bg-cover bg-center bg-no-repeat"
       style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/altura_web_Images/Front%20Eve%20-%20Aerial.jpeg');"
       aria-label="Hero section">
       <div id="slider-hero" class="swiper hero-swiper fixed inset-0 -z-20" aria-label="Altura hero image slider">
@@ -167,7 +167,7 @@
       </div>
       <header id="header" class="header " aria-label="Site header">
         <div class="header-wrapper">
-          <a href="/" class="logo-link" aria-label="Altura by Supreme - Return to homepage">
+          <a href="/index.html" class="logo-link" aria-label="Altura by Supreme - Return to homepage">
             <picture>
               <img src="images/altura_logo/altura_logo.png" alt="Altura by Supreme logo" class="logo-white" width="164"
                 height="32" decoding="async" fetchpriority="high" />
@@ -178,18 +178,18 @@
           <nav aria-label="Primary navigation">
             <ul>
               <li class="group">
-                <a href="home.html" class="active " aria-current="page" aria-label="Home">
+                <a href="#hero" class="active " aria-current="page" aria-label="Home">
                   Home
                 </a>
               </li>
               <li class="group">
-                <a href="about.html" class=" " aria-label="About">
+                <a href="#about-us" class=" " aria-label="About">
                   About
                 </a>
               </li>
               <li class="group">
-                <a href="projects.html" class=" " aria-label="Projects">
-                  Projects
+                <a href="#rooms-apartments" class=" " aria-label="Projects">
+                  Rooms & Apartments
                 </a>
               </li>
               <li class="group">
@@ -223,7 +223,7 @@
         <div class="self-stretch flex flex-col justify-center items-center gap-6 mb-4 lg:mb-0">
           <h1 data-aos="fade" id="hero-title"
             class="self-stretch text-center justify-start text-base-white-background text-4xl lg:text-[80px] font-medium leading-tight lg:leading-[88px] max-w-7xl mx-auto">
-            Altura by Supreme: Lagoon Resort Apartments &amp; Hotel
+            Lagoon Resort Apartments &amp; Hotel Altura by Supreme
           </h1>
           <p data-aos="fade" data-aos-delay="300"
             class="text-center justify-start text-base-white-background text-lg font-normal leading-tight lg:leading-relaxed max-w-[750px]">
@@ -242,7 +242,7 @@
 
 
 
-    <section class="section-white" aria-labelledby="about-title">
+    <section id="about-us" class="section-white" aria-labelledby="about-title">
       <div class="wrapper self-stretch px-5 py-10 items-center lg:items-start lg:px-20 lg:py-20 flex flex-col gap-20">
         <div class="self-stretch flex flex-col justify-start items-center lg:items-start gap-10">
           <span class="label label-solid-orange" aria-label="About Us">
@@ -322,7 +322,7 @@
           <div class="self-stretch flex flex-col justify-center items-center gap-6">
             <h2 class="self-stretch text-center justify-start text-secondary-navy text-4xl font-medium leading-tight"
               id="services-title">
-              Our Services: A Complete Lifestyle Ecosystem
+              A Complete Lifestyle Ecosystem
             </h2>
             <p class="max-w-[850px] text-center justify-start text-base-grey text-lg font-normal leading-relaxed">
               We provide tailored luxury solutions, designed to meet your needs and executed with Supreme precision and
@@ -475,9 +475,9 @@
               Why Altura?
             </h2>
           </div>
-          <a href="about.html" class="btn group btn-outline-dark hidden! lg:flex!" aria-label="Get to Know Us"
+          <a href="contact.html" class="btn group btn-outline-dark hidden! lg:flex!" aria-label="Get to Know Us"
             tabindex="0">
-            Get to Know Us
+            Contact Us
             <i class="btn-icon ph ph-arrow-right text-xl" aria-hidden="true"></i>
           </a>
         </div>
@@ -567,45 +567,252 @@
         </div>
       </div>
     </section>
-
-
     <section class="carasoul relative h-[600px] lg:h-screen w-full">
       <div class="swiper customCarasoul h-full w-full relative">
         <div class="swiper-wrapper">
-          <div class="swiper-slide h-full w-full">
+          <div class="swiper-slide h-full w-full relative">
             <img src="images/altura_web_Images/web-body/WhatsApp Image 2026-03-13 at 08.57.50.jpeg"
               class="h-full w-full object-cover" alt="Altura Resident's Club" loading="lazy">
+            <div class="carasoul-overlay-bg"></div>
+            <div class="custom-carasoul-content wrapper lg:px-20 px-5 w-full">
+              <h2 class="custom-carasoul-title">Elevated Lagoon Living</h2>
+              <p class="custom-carasoul-desc">
+                Experience the next generation of innovation at Altura, Sri Lanka's<br class="hidden lg:block">
+                pioneering 7-acre integrated beachfront resort.
+              </p>
+            </div>
           </div>
-          <div class="swiper-slide h-full w-full">
+          <div class="swiper-slide h-full w-full relative">
             <img src="images/altura_web_Images/web-body/WhatsApp Image 2026-03-13 at 08.57.51 (1).jpeg"
               class="h-full w-full object-cover" alt="Luxury Residential Suites" loading="lazy">
+            <div class="carasoul-overlay-bg"></div>
+            <div class="custom-carasoul-content wrapper lg:px-20 px-5 w-full">
+              <h2 class="custom-carasoul-title">Luxury Residential Suites</h2>
+              <p class="custom-carasoul-desc">
+                Homes that stand the test of time, built with precision, comfort, and durability,<br
+                  class="hidden lg:block"> featuring spacious balconies and "Timeless Views".
+              </p>
+            </div>
           </div>
-          <div class="swiper-slide h-full w-full">
+          <div class="swiper-slide h-full w-full relative">
             <img src="images/altura_web_Images/web-body/WhatsApp Image 2026-03-13 at 08.57.51.jpeg"
               class="h-full w-full object-cover" alt="Hospitality Operations" loading="lazy">
+            <div class="carasoul-overlay-bg"></div>
+            <div class="custom-carasoul-content wrapper lg:px-20 px-5 w-full">
+              <h2 class="custom-carasoul-title">Hospitality & Hotel Operations</h2>
+              <p class="custom-carasoul-desc">
+                A premium hotel experience integrated into your home, offering 88<br class="hidden lg:block"> premium
+                rooms and exquisite restaurant services.
+              </p>
+            </div>
           </div>
-          <div class="swiper-slide h-full w-full">
+          <div class="swiper-slide h-full w-full relative">
             <img src="images/altura_web_Images/web-body/WhatsApp Image 2026-03-13 at 08.57.52 (1).jpeg"
               class="h-full w-full object-cover" alt="Wellness Spa & Fitness" loading="lazy">
+            <div class="carasoul-overlay-bg"></div>
+            <div class="custom-carasoul-content wrapper lg:px-20 px-5 w-full">
+              <h2 class="custom-carasoul-title">Wellness, Spa & Fitness</h2>
+              <p class="custom-carasoul-desc">
+                Modernize your physical well-being with our state-of-the-art gym,<br class="hidden lg:block"> signature
+                spa, and dedicated sauna and steam rooms.
+              </p>
+            </div>
           </div>
-          <div class="swiper-slide h-full w-full">
+          <div class="swiper-slide h-full w-full relative">
             <img src="images/altura_web_Images/web-body/WhatsApp Image 2026-03-13 at 08.57.52.jpeg"
               class="h-full w-full object-cover" alt="Lagoon Recreation" loading="lazy">
+            <div class="carasoul-overlay-bg"></div>
+            <div class="custom-carasoul-content wrapper lg:px-20 px-5 w-full">
+              <h2 class="custom-carasoul-title">Lagoon Recreation Management</h2>
+              <p class="custom-carasoul-desc">
+                Smart, functional planning that maximizes the lagoon experience with a tranquil<br
+                  class="hidden lg:block"> fishing pier and direct jet ski, kayaking, and boating access.
+              </p>
+            </div>
           </div>
-          <div class="swiper-slide h-full w-full">
+          <div class="swiper-slide h-full w-full relative">
             <img src="images/altura_web_Images/web-body/WhatsApp Image 2026-03-13 at 08.57.53 (1).jpeg"
               class="h-full w-full object-cover" alt="Estate Management Dining" loading="lazy">
+            <div class="carasoul-overlay-bg"></div>
+            <div class="custom-carasoul-content wrapper lg:px-20 px-5 w-full">
+              <h2 class="custom-carasoul-title">Advanced Estate Management</h2>
+              <p class="custom-carasoul-desc">
+                Safe and efficient oversight from start to finish, including 24/7 security,<br class="hidden lg:block">
+                standby generator power, and professional site maintenance.
+              </p>
+            </div>
           </div>
         </div>
 
-        <div class="carasoul-overlay">
-          <div class="wrapper lg:px-20 px-5 w-full flex flex-col justify-end">
-            <h2 class="custom-carasoul-title">Elevated Lagoon Living</h2>
-            <p class="custom-carasoul-desc">
-              Experience the next generation of innovation at Altura, Sri Lanka's<br class="hidden lg:block"> pioneering
-              7-acre integrated beachfront resort.
+        <!-- Pagination wrapper explicitly positioned far below text -->
+        <div class="custom-carasoul-pagination-container wrapper lg:px-20 px-1 w-full">
+          <div class="swiper-pagination custom-carasoul-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="room-layout-section">
+      <div class="wrapper px-5 lg:px-20">
+
+
+        <div id="rooms-apartments" class="self-stretch flex flex-col justify-center items-center gap-10">
+          <span class="label label-solid-orange" aria-label="Our Services">
+            Our Rooms & Apartments
+          </span>
+
+          <div class="self-stretch flex flex-col justify-center items-center gap-6">
+            <h2 class="self-stretch text-center justify-start text-secondary-navy text-4xl font-medium leading-tight"
+              id="services-title">
+              Intelligent Living Spaces
+            </h2>
+            <p class="max-w-[850px] text-center justify-start text-base-grey text-lg mb-8 font-normal leading-relaxed">
+              Each layout is a masterpiece of spatial innovation, featuring an open-concept flow that seamlessly
+              integrates refined internal living areas with expansive private verandas.
             </p>
-            <div class="swiper-pagination custom-carasoul-pagination"></div>
+          </div>
+        </div>
+
+        <div class="swiper mt-10 layoutSwiper">
+          <div class="swiper-wrapper">
+            <!-- Layout 01 -->
+            <div class="swiper-slide">
+              <div class="room-layout-container">
+                <div class="room-layout-main">
+                  <div class="room-layout-image-wrapper" data-aos="fade-right">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_01/Screenshot 2026-04-06 034848.png"
+                      alt="Floor Plan Type A/B" class="room-layout-image" />
+                  </div>
+                  <div class="room-layout-details" data-aos="fade-left">
+                    <div class="layout-swiper-nav">
+                      <div class="layout-current-index">
+                        <span class="current-layout-num">01</span><span class="layout-total-index">/(02)</span>
+                      </div>
+                      <button class="layout-next layout-nav-btn" aria-label="Next Layout">
+                        <i class="ph ph-arrow-right"></i>
+                      </button>
+                    </div>
+                    <div class="room-layout-type">Type A / A' / B / B'</div>
+                    <h3 class="room-layout-title">The Versatile 2-Bedroom Suite</h3>
+                    <ul class="room-layout-list">
+                      <li>Total Area: 864.65 sqft.</li>
+                      <li>Living Space: Features a spacious open-concept Living and Dining area.</li>
+                      <li>Configuration: 02 Bedrooms and 02 Bathrooms.</li>
+                      <li>Outdoor Living: Equipped with 03 private Balconies designed to capture the lagoon breeze and
+                        surrounding vistas.</li>
+                      <li>Key Features: Includes 01 dedicated Module Pantry, a central Pantry, and 01 allocated Parking
+                        slot.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="room-layout-gallery" data-aos="fade-up">
+                  <div class="gallery-item"
+                    data-tour-url="https://sketchfab.com/models/9d815881f59744758f44f4d25616af46/embed">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_01/Apartment 1.jpg"
+                      alt="Living Area View 1" />
+                    <div class="gallery-overlay">
+                      <i class="ph ph-cube"></i>
+                      <span>Visit Virtual Room</span>
+                    </div>
+                  </div>
+                  <div class="gallery-item"
+                    data-tour-url="https://sketchfab.com/models/cef1317334a5422a8f954bf4b35ecb4a/embed">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_01/Apartment 2.jpg"
+                      alt="Bedroom View" />
+                    <div class="gallery-overlay">
+                      <i class="ph ph-cube"></i>
+                      <span>Visit Virtual Room</span>
+                    </div>
+                  </div>
+                  <div class="gallery-item"
+                    data-tour-url="https://sketchfab.com/models/9d815881f59744758f44f4d25616af46/embed">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_01/Apartment 3.jpg"
+                      alt="Dining Area" />
+                    <div class="gallery-overlay">
+                      <i class="ph ph-cube"></i>
+                      <span>Visit Virtual Room</span>
+                    </div>
+                  </div>
+                  <div class="gallery-item"
+                    data-tour-url="https://sketchfab.com/models/cef1317334a5422a8f954bf4b35ecb4a/embed">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_01/Apartment 1.jpg"
+                      alt="Living Area View 2" />
+                    <div class="gallery-overlay">
+                      <i class="ph ph-cube"></i>
+                      <span>Visit Virtual Room</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Layout 02 -->
+            <div class="swiper-slide">
+              <div class="room-layout-container">
+                <div class="room-layout-main">
+                  <div class="room-layout-image-wrapper">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_02/Screenshot 2026-04-06 035005.png"
+                      alt="Floor Plan Type C/D" class="room-layout-image" />
+                  </div>
+                  <div class="room-layout-details">
+                    <div class="layout-swiper-nav">
+                      <div class="layout-current-index">
+                        <span class="current-layout-num">02</span><span class="layout-total-index">/(02)</span>
+                      </div>
+                      <button class="layout-prev layout-nav-btn" aria-label="Previous Layout">
+                        <i class="ph ph-arrow-left"></i>
+                      </button>
+                    </div>
+                    <div class="room-layout-type">Type C / C' / D / D'</div>
+                    <h3 class="room-layout-title">The Grand 3-Bedroom Suite</h3>
+                    <ul class="room-layout-list">
+                      <li>Total Area: 1150.00 sqft.</li>
+                      <li>Living Space: Open-plan living with extended panoramic views.</li>
+                      <li>Configuration: 03 Bedrooms and 03 Bathrooms.</li>
+                      <li>Outdoor Living: Large corner balcony with lagoon and sunset views.</li>
+                      <li>Key Features: Modular kitchen, laundry area, and two allocated parking slots.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="room-layout-gallery">
+                  <div class="gallery-item"
+                    data-tour-url="https://sketchfab.com/models/9d815881f59744758f44f4d25616af46/embed">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_02/Apartment 2.jpg"
+                      alt="Suite View 1" />
+                    <div class="gallery-overlay">
+                      <i class="ph ph-cube"></i>
+                      <span>Visit Virtual Room</span>
+                    </div>
+                  </div>
+                  <div class="gallery-item"
+                    data-tour-url="https://sketchfab.com/models/cef1317334a5422a8f954bf4b35ecb4a/embed">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_02/Apartment 3.jpg"
+                      alt="Master Suite" />
+                    <div class="gallery-overlay">
+                      <i class="ph ph-cube"></i>
+                      <span>Visit Virtual Room</span>
+                    </div>
+                  </div>
+                  <div class="gallery-item"
+                    data-tour-url="https://sketchfab.com/models/cef1317334a5422a8f954bf4b35ecb4a/embed">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_02/Apartment 4.jpg"
+                      alt="Balcony View" />
+                    <div class="gallery-overlay">
+                      <i class="ph ph-cube"></i>
+                      <span>Visit Virtual Room</span>
+                    </div>
+                  </div>
+                  <div class="gallery-item"
+                    data-tour-url="https://sketchfab.com/models/9d815881f59744758f44f4d25616af46/embed">
+                    <img src="images/altura_web_Images/web-body/room_layout/layout_02/Apartment 2.jpg"
+                      alt="Suite View 2" />
+                    <div class="gallery-overlay">
+                      <i class="ph ph-cube"></i>
+                      <span>Visit Virtual Room</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -632,10 +839,10 @@
                 <!-- prettier-ignore -->
                 <picture class="absolute inset-0 z-10">
                   <source
-                    srcset="images/gallery-01@1x.webp 1x, images/gallery-01@2x.webp 2x, images/gallery-01@3x.webp 3x"
-                    type="image/webp" />
-                  <img class="h-full w-full object-cover" src="images/test.png" width="900" height="480"
-                    alt="Modern hillside home with panoramic views" loading="lazy" />
+                    srcset="images/altura_web_Images/web-body/layout.png 1x, images/altura_web_Images/web-body/layout.png 2x, images/altura_web_Images/web-body/layout.png 3x"
+                    type="image/png " />
+                  <img class="h-full w-full object-cover" src="images/altura_web_Images/web-body/layout.png" width="900"
+                    height="480" alt="Modern hillside home with panoramic views" loading="lazy" />
                 </picture>
                 <div
                   class="absolute inset-0 z-20 px-4 py-6 lg:p-6 bg-gradient-to-t from-black/50 from-[17%] to-black/0 flex flex-col justify-end items-start text-white text-base font-normal leading-relaxed [text-shadow:_0px_4px_4px_rgb(0_0_0_/_0.50)]">
@@ -659,15 +866,15 @@
                 </div>
               </div>
             </div>
-            <div
+            <!-- <div
               class="swiper-slide bg-secondary-navy self-stretch flex flex-col lg:flex-row justify-start lg:justify-between items-start relative gap-10 lg:gap-0">
               <div class="aspect-[35/52] lg:aspect-[15/8] w-full lg:w-[71%] relative">
-                <!-- prettier-ignore -->
-                <picture class="absolute inset-0 z-10">
-                  <source srcset="images/hero-03@1x.webp 1x, images/hero-03@2x.webp 2x, images/hero-03@3x.webp 3x"
+                 <picture class="absolute inset-0 z-10">
+                  <source
+                    srcset="images/altura_web_Images/web-body/layout.png 1x, images/altura_web_Images/web-body/layout.png 2x, images/altura_web_Images/web-body/layout.png 3x"
                     type="image/webp" />
-                  <img class="h-full w-full object-cover" src="images/hero-03@1x.webp" width="900" height="480"
-                    alt="Modern hillside home with panoramic views" loading="lazy" />
+                  <img class="h-full w-full object-cover" src="images/altura_web_Images/web-body/layout.png" width="900"
+                    height="480" alt="Modern hillside home with panoramic views" loading="lazy" />
                 </picture>
                 <div
                   class="absolute inset-0 z-20 px-4 py-6 lg:p-6 bg-gradient-to-t from-black/50 from-[17%] to-black/0 flex flex-col justify-end items-start text-white text-base font-normal leading-relaxed [text-shadow:_0px_4px_4px_rgb(0_0_0_/_0.50)]">
@@ -696,12 +903,11 @@
                   </div>
                 </div>
               </div>
-            </div>
-            <div
+            </div> -->
+            <!-- <div
               class="swiper-slide bg-secondary-navy self-stretch flex flex-col lg:flex-row justify-start lg:justify-between items-start relative gap-10 lg:gap-0">
               <div class="aspect-[35/52] lg:aspect-[15/8] w-full lg:w-[71%] relative">
-                <!-- prettier-ignore -->
-                <picture class="absolute inset-0 z-10">
+                 <picture class="absolute inset-0 z-10">
                   <source srcset="images/hero-04@1x.webp 1x, images/hero-04@2x.webp 2x, images/hero-04@3x.webp 3x"
                     type="image/webp" />
                   <img class="h-full w-full object-cover" src="images/hero-04@1x.webp" width="900" height="480"
@@ -735,13 +941,13 @@
                 </div>
               </div>
             </div>
+          </div> -->
+            <nav class="mt-20 lg:mt-0 lg:absolute right-0 bottom-0 z-10 w-full lg:w-[26%]"
+              aria-label="Project navigation">
+              <div id="slider-pagination-featured-projects" class="flex justify-start items-center gap-3"></div>
+            </nav>
           </div>
-          <nav class="mt-20 lg:mt-0 lg:absolute right-0 bottom-0 z-10 w-full lg:w-[26%]"
-            aria-label="Project navigation">
-            <div id="slider-pagination-featured-projects" class="flex justify-start items-center gap-3"></div>
-          </nav>
         </div>
-      </div>
     </section>
     <section class="section-white" aria-labelledby="work-process-title">
       <div
@@ -778,25 +984,8 @@
               <li> Proven Developer Track Record: Built by the Supreme Group, backed by decades of expertise and a 98%
                 project success rate.</li>
           </article>
-          <article data-aos="fade-up" data-aos-delay="100"
-            class="w-full py-10 border-b-[1.50px] border-base-grey-stroke hover:border-primary-orange transition-all flex flex-col justify-start items-start gap-6">
-            <div class="self-stretch flex  justify-center  items-center gap-6">
-              <div class="justify-start">
-                <span class="text-secondary-navy text-xl font-semibold leading-loose">02</span><span
-                  class="text-secondary-navy text-xl font-normal leading-loose">/</span><span
-                  class="text-base-grey-stroke text-xl font-normal leading-loose">(03)</span>
-              </div>
-              <i class="ph ph-arrow-right text-xl text-secondary-navy" aria-hidden="true"></i>
-            </div>
-            <h3 class="self-stretch justify-start text-secondary-navy text-2xl font-medium leading-tight">
-              Design &amp; Architecture
-            </h3>
-            <p class="self-stretch justify-start text-base-grey text-base font-normal leading-relaxed">
-              Visualizing the project with practical designs brings your ideas to life, focusing on both functionality
-              and aesthetics, align with your overall vision and goals.
-            </p>
-          </article>
-          <article data-aos="fade-up" data-aos-delay="200"
+
+          <!-- <article data-aos="fade-up" data-aos-delay="200"
             class="w-full py-10 border-b-[1.50px] border-base-grey-stroke hover:border-primary-orange transition-all flex flex-col justify-start items-start gap-6">
             <div class="self-stretch flex   justify-end items-center gap-6">
               <div class="justify-start">
@@ -813,571 +1002,14 @@
               Building with precision and expert supervision ensures every detail is executed with accuracy, maintaining
               high quality and meeting your project’s requirements.
             </p>
-          </article>
+          </article> -->
         </div>
       </div>
     </section>
-    <section class="section-white" aria-labelledby="testimonials-title">
-      <div class="wrapper px-5 py-10 lg:p-20 flex flex-col justify-start items-start gap-20">
-        <div class="self-stretch flex flex-col justify-center items-start gap-10">
-          <span class="label label-solid-orange" aria-label="Testimonials">
-            Testimonials
-          </span>
 
-          <div class="self-stretch flex flex-col lg:flex-row justify-end items-end gap-20 lg:gap-10">
-            <div class="flex-1 flex flex-col justify-start items-start gap-6">
-              <h2 class="self-stretch justify-start text-secondary-navy text-4xl font-medium leading-tight"
-                id="testimonials-title">
-                What Our Clients Say
-              </h2>
-              <p class="self-stretch justify-start text-base-grey text-lg font-normal leading-relaxed">
-                Hear from those who've built with us and see how we brought their
-                visions to life.
-              </p>
-            </div>
-            <nav class="flex justify-start items-start gap-6" aria-label="Testimonial navigation">
-              <button id="slider-testimonials-button-prev" data-icon="true" data-size="large" data-variant="outline"
-                class="px-6 py-3.5 outline-[0.50px] outline-offset-[-0.50px] outline-secondary-navy flex justify-start items-center text-secondary-navy transition-all hover:bg-primary-orange hover:text-base-white hover:outline-primary-orange cursor-pointer"
-                aria-label="Previous testimonial">
-                <i class="ph ph-arrow-left text-xl" aria-hidden="true"></i>
-              </button>
-              <button id="slider-testimonials-button-next" data-icon="true" data-size="large" data-variant="primary"
-                class="px-6 py-3.5 outline-[0.50px] outline-offset-[-0.50px] outline-secondary-navy flex justify-start items-center text-secondary-navy transition-all hover:bg-primary-orange hover:text-base-white hover:outline-primary-orange cursor-pointer"
-                aria-label="Next testimonial">
-                <i class="ph ph-arrow-right text-xl" aria-hidden="true"></i>
-              </button>
-            </nav>
-          </div>
-        </div>
-        <div id="slider-testimonials" class="swiper w-full">
-          <ul class="swiper-wrapper w-full" aria-label="Client testimonials">
-            <li class="swiper-slide">
-              <blockquote class="p-10 bg-primary-light-orange flex flex-col justify-start items-start gap-10">
-                <picture>
-                  <source srcset="images/icon-quote.svg" type="image/svg+xml" />
-                  <img src="images/icon-quote@1x.png" srcset="images/icon-quote@1x.png 1x, images/icon-quote@2x.png 2x"
-                    alt="Quote icon" width="60" height="46" aria-hidden="true" />
-                </picture>
-                <div class="self-stretch flex flex-1 flex-col justify-start items-start gap-4">
-                  <p class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-normal">
-                    "Altura by Supreme exceeded all expectations. The experience was better than we imagined!"
-                  </p>
-                  <p class="self-stretch mt-auto justify-start text-base-grey text-base font-normal leading-relaxed">
-                    Their team was professional, skilled, and attentive, providing excellent support throughout. Highly
-                    recommended for building your forever home.
-                  </p>
-                </div>
-                <footer class="justify-center text-xl">
-                  <cite>
-                    <span class="text-secondary-navy font-semibold leading-relaxed">Emily Santos, </span><span
-                      class="text-base-grey font-normal leading-relaxed">Residential Client</span>
-                  </cite>
-                </footer>
-              </blockquote>
-            </li>
-            <li class="swiper-slide">
-              <blockquote class="p-10 bg-primary-light-orange flex flex-col justify-start items-start gap-10">
-                <picture>
-                  <source srcset="images/icon-quote.svg" type="image/svg+xml" />
-                  <img src="images/icon-quote@1x.png" srcset="images/icon-quote@1x.png 1x, images/icon-quote@2x.png 2x"
-                    alt="Quote icon" width="60" height="46" aria-hidden="true" />
-                </picture>
-                <div class="self-stretch flex flex-1 flex-col justify-start items-start gap-4">
-                  <p class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-normal">
-                    "From consultation to handover, their team was responsive, professional, and reliable."
-                  </p>
-                  <p class="self-stretch mt-auto justify-start text-base-grey text-base font-normal leading-relaxed">
-                    Altura by Supreme delivers a seamless, well-managed experience with consistent quality and attention
-                    to detail. We&#x27;d gladly recommend it to discerning residents and investors.
-                  </p>
-                </div>
-                <footer class="justify-center text-xl">
-                  <cite>
-                    <span class="text-secondary-navy font-semibold leading-relaxed">Mark Li, </span><span
-                      class="text-base-grey font-normal leading-relaxed">Commercial Developer</span>
-                  </cite>
-                </footer>
-              </blockquote>
-            </li>
-            <li class="swiper-slide">
-              <blockquote class="p-10 bg-primary-light-orange flex flex-col justify-start items-start gap-10">
-                <picture>
-                  <source srcset="images/icon-quote.svg" type="image/svg+xml" />
-                  <img src="images/icon-quote@1x.png" srcset="images/icon-quote@1x.png 1x, images/icon-quote@2x.png 2x"
-                    alt="Quote icon" width="60" height="46" aria-hidden="true" />
-                </picture>
-                <div class="self-stretch flex flex-1 flex-col justify-start items-start gap-4">
-                  <p class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-normal">
-                    "Altura by Supreme exceeded all expectations. The experience was better than we imagined!"
-                  </p>
-                  <p class="self-stretch mt-auto justify-start text-base-grey text-base font-normal leading-relaxed">
-                    Their team was professional, skilled, and attentive, providing excellent support throughout. Highly
-                    recommended for building your forever home.
-                  </p>
-                </div>
-                <footer class="justify-center text-xl">
-                  <cite>
-                    <span class="text-secondary-navy font-semibold leading-relaxed">Emily Santos, </span><span
-                      class="text-base-grey font-normal leading-relaxed">Residential Client</span>
-                  </cite>
-                </footer>
-              </blockquote>
-            </li>
-            <li class="swiper-slide">
-              <blockquote class="p-10 bg-primary-light-orange flex flex-col justify-start items-start gap-10">
-                <picture>
-                  <source srcset="images/icon-quote.svg" type="image/svg+xml" />
-                  <img src="images/icon-quote@1x.png" srcset="images/icon-quote@1x.png 1x, images/icon-quote@2x.png 2x"
-                    alt="Quote icon" width="60" height="46" aria-hidden="true" />
-                </picture>
-                <div class="self-stretch flex flex-1 flex-col justify-start items-start gap-4">
-                  <p class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-normal">
-                    "From consultation to handover, their team was responsive, professional, and reliable."
-                  </p>
-                  <p class="self-stretch mt-auto justify-start text-base-grey text-base font-normal leading-relaxed">
-                    Altura by Supreme delivers a seamless, well-managed experience with consistent quality and attention
-                    to detail. We&#x27;d gladly recommend it to discerning residents and investors.
-                  </p>
-                </div>
-                <footer class="justify-center text-xl">
-                  <cite>
-                    <span class="text-secondary-navy font-semibold leading-relaxed">Mark Li, </span><span
-                      class="text-base-grey font-normal leading-relaxed">Commercial Developer</span>
-                  </cite>
-                </footer>
-              </blockquote>
-            </li>
-            <li class="swiper-slide">
-              <blockquote class="p-10 bg-primary-light-orange flex flex-col justify-start items-start gap-10">
-                <picture>
-                  <source srcset="images/icon-quote.svg" type="image/svg+xml" />
-                  <img src="images/icon-quote@1x.png" srcset="images/icon-quote@1x.png 1x, images/icon-quote@2x.png 2x"
-                    alt="Quote icon" width="60" height="46" aria-hidden="true" />
-                </picture>
-                <div class="self-stretch flex flex-1 flex-col justify-start items-start gap-4">
-                  <p class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-normal">
-                    "Altura by Supreme exceeded all expectations. The experience was better than we imagined!"
-                  </p>
-                  <p class="self-stretch mt-auto justify-start text-base-grey text-base font-normal leading-relaxed">
-                    Their team was professional, skilled, and attentive, providing excellent support throughout. Highly
-                    recommended for building your forever home.
-                  </p>
-                </div>
-                <footer class="justify-center text-xl">
-                  <cite>
-                    <span class="text-secondary-navy font-semibold leading-relaxed">Emily Santos, </span><span
-                      class="text-base-grey font-normal leading-relaxed">Residential Client</span>
-                  </cite>
-                </footer>
-              </blockquote>
-            </li>
-            <li class="swiper-slide">
-              <blockquote class="p-10 bg-primary-light-orange flex flex-col justify-start items-start gap-10">
-                <picture>
-                  <source srcset="images/icon-quote.svg" type="image/svg+xml" />
-                  <img src="images/icon-quote@1x.png" srcset="images/icon-quote@1x.png 1x, images/icon-quote@2x.png 2x"
-                    alt="Quote icon" width="60" height="46" aria-hidden="true" />
-                </picture>
-                <div class="self-stretch flex flex-1 flex-col justify-start items-start gap-4">
-                  <p class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-normal">
-                    "From consultation to handover, their team was responsive, professional, and reliable."
-                  </p>
-                  <p class="self-stretch mt-auto justify-start text-base-grey text-base font-normal leading-relaxed">
-                    Altura by Supreme delivers a seamless, well-managed experience with consistent quality and attention
-                    to detail. We&#x27;d gladly recommend it to discerning residents and investors.
-                  </p>
-                </div>
-                <footer class="justify-center text-xl">
-                  <cite>
-                    <span class="text-secondary-navy font-semibold leading-relaxed">Mark Li, </span><span
-                      class="text-base-grey font-normal leading-relaxed">Commercial Developer</span>
-                  </cite>
-                </footer>
-              </blockquote>
-            </li>
-          </ul>
-          <nav id="slider-pagination-testimonials" class="self-stretch flex justify-center items-center gap-3 mt-8"
-            aria-label="Testimonial pagination"></nav>
-        </div>
-      </div>
-    </section>
-    <section class="section-white" aria-labelledby="pricing-title">
-      <div class="wrapper px-5 py-10 lg:p-20 flex flex-col justify-start items-center gap-20">
-        <div class="self-stretch flex flex-col justify-center items-center gap-10">
-          <span class="label label-solid-orange" aria-label="Pricing">
-            Our Floor Plan
-          </span>
 
-          <div class="flex flex-col justify-start items-center gap-6 px-5">
-            <h2 class="text-center justify-start text-secondary-navy text-4xl font-medium leading-tight"
-              id="pricing-title">
-              Intelligent Living Spaces
-            </h2>
-            <p class="text-center justify-start text-base-grey text-lg font-normal leading-relaxed">
-              Each layout is a masterpiece of spatial innovation, featuring an open-concept flow that seamlessly
-              integrates refined internal living areas with expansive private verandas.
-            </p>
-          </div>
-        </div>
-        <div class="self-stretch grid grid-cols-1 lg:grid-cols-3 gap-10" aria-label="Pricing plans">
-          <!-- prettier-ignore -->
-          <div data-aos="fade-up" data-aos-delay="000">
-            <article
-              class="group transition-all bg-base-white hover:bg-secondary-navy px-8 pt-8 pb-10 outline-[0.50px] outline-offset-[-0.50px] outline-secondary-navy flex flex-col justify-start items-center gap-10">
-              <div class="self-stretch flex flex-col justify-center items-center gap-6">
-                <div class="self-stretch flex flex-col justify-start items-start gap-2">
-                  <h3
-                    class="self-stretch justify-start line-clamp-1 text-secondary-navy transition-all group-hover:text-base-white text-2xl font-medium leading-tight">
-                    Starter Package
-                  </h3>
-                </div>
-              </div>
-              <div class="self-stretch flex flex-col justify-start items-start gap-2">
-                <p
-                  class="self-stretch justify-start text-base-grey transition-all group-hover:text-base-white-background{ text-base font-normal leading-tight line-clamp-1">
-                  Start from
-                </p>
-                <div
-                  class="self-stretch justify-start text-secondary-navy transition-all group-hover:text-base-white text-3xl font-medium leading-tight line-clamp-1"
-                  aria-label="Price: $1000/mo">
-                  $1000/mo
-                </div>
-              </div>
-              <a href="#"
-                class="self-stretch px-6 py-3.5 duration-300 bg-primary-light-orange text-secondary-navy transition-all group-hover:bg-primary-orange group-hover:text-base-white inline-flex justify-center items-center gap-3 text-center text-base font-medium leading-tight hover:shadow-2xl hover:bg-base-white hover:text-primary-orange"
-                aria-label="Choose Starter Package package">
-                Subscribe Package
-              </a>
-              <div class="self-stretch flex flex-col justify-start items-start gap-4">
-                <h4
-                  class="self-stretch justify-start text-secondary-navy transition-all group-hover:text-base-white text-lg font-medium leading-tight">
-                  Features
-                </h4>
-                <ul class="self-stretch flex flex-col justify-start items-start gap-4" aria-label="Package features">
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Ideal for small builds or renovations
-                    </span>
-                  </li>
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Includes consultation and 2 revisions
-                    </span>
-                  </li>
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Basic timeline and cost report
-                    </span>
-                  </li>
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Site evaluation and permit assistance
-                    </span>
-                  </li>
-                </ul>
-              </div>
-            </article>
-          </div>
-          <div data-aos="fade-up" data-aos-delay="100">
-            <article
-              class="group transition-all bg-base-white hover:bg-secondary-navy px-8 pt-8 pb-10 outline-[0.50px] outline-offset-[-0.50px] outline-secondary-navy flex flex-col justify-start items-center gap-10">
-              <div class="self-stretch flex flex-col justify-center items-center gap-6">
-                <div class="self-stretch flex flex-col justify-start items-start gap-2">
-                  <h3
-                    class="self-stretch justify-start line-clamp-1 text-secondary-navy transition-all group-hover:text-base-white text-2xl font-medium leading-tight">
-                    Standard Package
-                  </h3>
-                </div>
-              </div>
-              <div class="self-stretch flex flex-col justify-start items-start gap-2">
-                <p
-                  class="self-stretch justify-start text-base-grey transition-all group-hover:text-base-white-background{ text-base font-normal leading-tight line-clamp-1">
-                  Start from
-                </p>
-                <div
-                  class="self-stretch justify-start text-secondary-navy transition-all group-hover:text-base-white text-3xl font-medium leading-tight line-clamp-1"
-                  aria-label="Price: $2000/mo">
-                  $2000/mo
-                </div>
-              </div>
-              <a href="#"
-                class="self-stretch px-6 py-3.5 duration-300 bg-primary-light-orange text-secondary-navy transition-all group-hover:bg-primary-orange group-hover:text-base-white inline-flex justify-center items-center gap-3 text-center text-base font-medium leading-tight hover:shadow-2xl hover:bg-base-white hover:text-primary-orange"
-                aria-label="Choose Standard Package package">
-                Subscribe Package
-              </a>
-              <div class="self-stretch flex flex-col justify-start items-start gap-4">
-                <h4
-                  class="self-stretch justify-start text-secondary-navy transition-all group-hover:text-base-white text-lg font-medium leading-tight">
-                  Features
-                </h4>
-                <ul class="self-stretch flex flex-col justify-start items-start gap-4" aria-label="Package features">
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Mid-sized residential projects
-                    </span>
-                  </li>
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Full project management
-                    </span>
-                  </li>
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      3D renderings and layout
-                    </span>
-                  </li>
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Weekly progress updates
-                    </span>
-                  </li>
-                </ul>
-              </div>
-            </article>
-          </div>
-          <div data-aos="fade-up" data-aos-delay="200">
-            <article
-              class="group transition-all bg-base-white hover:bg-secondary-navy px-8 pt-8 pb-10 outline-[0.50px] outline-offset-[-0.50px] outline-secondary-navy flex flex-col justify-start items-center gap-10">
-              <div class="self-stretch flex flex-col justify-center items-center gap-6">
-                <div class="self-stretch flex flex-col justify-start items-start gap-2">
-                  <h3
-                    class="self-stretch justify-start line-clamp-1 text-secondary-navy transition-all group-hover:text-base-white text-2xl font-medium leading-tight">
-                    Premium Package
-                  </h3>
-                </div>
-              </div>
-              <div class="self-stretch flex flex-col justify-start items-start gap-2">
-                <div class="h-5">&nbsp;</div>
-                <div
-                  class="self-stretch justify-start text-secondary-navy transition-all group-hover:text-base-white text-3xl font-medium leading-tight line-clamp-1"
-                  aria-label="Price: Costum Pricing">
-                  Costum Pricing
-                </div>
-              </div>
-              <a href="#"
-                class="self-stretch px-6 py-3.5 duration-300 bg-primary-light-orange text-secondary-navy transition-all group-hover:bg-primary-orange group-hover:text-base-white inline-flex justify-center items-center gap-3 text-center text-base font-medium leading-tight hover:shadow-2xl hover:bg-base-white hover:text-primary-orange"
-                aria-label="Choose Premium Package package">
-                Subscribe Package
-              </a>
-              <div class="self-stretch flex flex-col justify-start items-start gap-4">
-                <h4
-                  class="self-stretch justify-start text-secondary-navy transition-all group-hover:text-base-white text-lg font-medium leading-tight">
-                  Features
-                </h4>
-                <ul class="self-stretch flex flex-col justify-start items-start gap-4" aria-label="Package features">
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Large-scale construction
-                    </span>
-                  </li>
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Includes full lifecycle support
-                    </span>
-                  </li>
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Comprehensive design-build service
-                    </span>
-                  </li>
-                  <li class="self-stretch inline-flex justify-start items-center gap-1.5">
-                    <i class="ph ph-check-circle text-lg text-secondary-navy transition-all group-hover:text-base-white"
-                      aria-hidden="true"></i>
-                    <span
-                      class="flex-1 justify-start text-base-grey transition-all group-hover:text-base-grey-stroke text-base font-normal leading-tight">
-                      Premium materials sourcing
-                    </span>
-                  </li>
-                </ul>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="section-white" aria-labelledby="blog-title">
-      <div
-        class="wrapper self-stretch px-5 pt-10 py-20 lg:px-20 lg:pt-20 lg:pb-28 flex flex-col justify-center items-center gap-20">
-        <div class="self-stretch flex flex-col justify-center items-center gap-10">
-          <span class="label label-solid-orange" aria-label="Blog">
-            Blog
-          </span>
 
-          <div class="self-stretch flex flex-col justify-center items-center gap-6">
-            <h2 class="self-stretch text-center justify-start text-base-black text-4xl font-medium leading-tight"
-              id="blog-title">
-              Insights & Updates
-            </h2>
-            <p class="self-stretch text-center justify-start text-base-grey text-lg font-normal leading-relaxed">
-              Explore trends, tips, and inspiration in construction
-            </p>
-          </div>
-        </div>
-        <ul class="self-stretch flex flex-col lg:flex-row justify-start items-start gap-20 list-none p-0 m-0"
-          aria-label="Blog articles">
-          <li class="flex-1 flex flex-col justify-start items-start gap-8">
-            <article class="w-full flex flex-col justify-start items-start gap-6 pb-8 ">
-              <!-- prettier-ignore -->
-              <a href="project-details.html" class="hover:opacity-50 transition-opacity w-full"
-                aria-label="Read full article">
-                <picture class="w-full block aspect-[35/28] lg:aspect-[15/7]">
-                  <source
-                    srcset="images/picture-blog-01@1x.webp 1x, images/picture-blog-01@2x.webp 2x, images/picture-blog-01@3x.webp 3x"
-                    type="image/webp" />
-                  <img class="h-full w-full object-cover" src="images/picture-blog-01@1x.webp" width="auto"
-                    height="auto" alt="Blog article cover image" />
-                </picture>
-              </a>
-              <div class="self-stretch flex justify-between items-center">
-                <a href="project-details.html" class="hover:opacity-50 transition-opacity"
-                  aria-label="View articles in Client Guide category">
-                  <span class="label label-outline-dark" aria-label="Client Guide">
-                    Client Guide
-                  </span>
-
-                </a>
-                <time class="justify-start text-base-grey text-lg font-normal leading-relaxed pl-5"
-                  datetime="March 17, 2026">
-                  March 17, 2026
-                </time>
-              </div>
-              <a href="project-details.html"
-                class="self-stretch flex flex-col justify-start items-start hover:opacity-50 transition-opacity"
-                aria-label="Read article: Choosing the Right Contractor for Your Project">
-                <h3 class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-snug">
-                  Choosing the Right Contractor for Your Project
-                </h3>
-              </a>
-              <div class="self-stretch inline-flex justify-start items-center gap-3">
-                <a href="project-details.html"
-                  class="justify-start text-secondary-navy text-lg font-medium leading-tight hover:opacity-50 transition-opacity"
-                  aria-label="View articles by Albert Sandy">
-                  Albert Sandy
-                </a>
-                <span class="bg-primary-orange size-3 rounded-full block" aria-hidden="true"></span>
-                <span class="justify-start text-base-grey text-lg font-normal leading-tight">
-                  10 minutes reading
-                </span>
-              </div>
-            </article>
-          </li>
-          <li class="flex-1 flex flex-col justify-start items-start gap-8">
-            <article
-              class="w-full flex flex-col justify-start items-start gap-6 pb-8  border-b-[0.80px] border-base-grey-stroke">
-              <!-- prettier-ignore -->
-              <div class="self-stretch flex justify-between items-center">
-                <a href="project-details.html" class="hover:opacity-50 transition-opacity"
-                  aria-label="View articles in Construction Tips category">
-                  <span class="label label-outline-dark" aria-label="Construction Tips">
-                    Construction Tips
-                  </span>
-
-                </a>
-                <time class="justify-start text-base-grey text-lg font-normal leading-relaxed pl-5"
-                  datetime="March 17, 2026">
-                  March 17, 2026
-                </time>
-              </div>
-              <a href="project-details.html"
-                class="self-stretch flex flex-col justify-start items-start hover:opacity-50 transition-opacity"
-                aria-label="Read article: How to
-          Plan Your Commercial Build Effectively and Efficiently">
-                <h3 class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-snug">
-                  How to
-                  Plan Your Commercial Build Effectively and Efficiently
-                </h3>
-              </a>
-              <div class="self-stretch inline-flex justify-start items-center gap-3">
-                <a href="project-details.html"
-                  class="justify-start text-secondary-navy text-lg font-medium leading-tight hover:opacity-50 transition-opacity"
-                  aria-label="View articles by Albert
-          Sandy">
-                  Albert
-                  Sandy
-                </a>
-                <span class="bg-primary-orange size-3 rounded-full block" aria-hidden="true"></span>
-                <span class="justify-start text-base-grey text-lg font-normal leading-tight">
-                  5 minutes reading
-                </span>
-              </div>
-            </article>
-            <article
-              class="w-full flex flex-col justify-start items-start gap-6 pb-8  border-b-[0.80px] border-base-grey-stroke">
-              <!-- prettier-ignore -->
-              <div class="self-stretch flex justify-between items-center">
-                <a href="project-details.html" class="hover:opacity-50 transition-opacity"
-                  aria-label="View articles in Green Building category">
-                  <span class="label label-outline-dark" aria-label="Green Building">
-                    Green Building
-                  </span>
-
-                </a>
-                <time class="justify-start text-base-grey text-lg font-normal leading-relaxed pl-5"
-                  datetime="March 17, 2026">
-                  March 17, 2026
-                </time>
-              </div>
-              <a href="project-details.html"
-                class="self-stretch flex flex-col justify-start items-start hover:opacity-50 transition-opacity"
-                aria-label="Read article: Why Sustainable and
-          Efficient Building Matters in 2025">
-                <h3 class="self-stretch justify-start text-secondary-navy text-xl font-medium leading-snug">
-                  Why Sustainable and
-                  Efficient Building Matters in 2025
-                </h3>
-              </a>
-              <div class="self-stretch inline-flex justify-start items-center gap-3">
-                <a href="project-details.html"
-                  class="justify-start text-secondary-navy text-lg font-medium leading-tight hover:opacity-50 transition-opacity"
-                  aria-label="View articles by Jordy Alba">
-                  Jordy Alba
-                </a>
-                <span class="bg-primary-orange size-3 rounded-full block" aria-hidden="true"></span>
-                <span class="justify-start text-base-grey text-lg font-normal leading-tight">
-                  7
-                  minutes reading
-                </span>
-              </div>
-            </article>
-
-          </li>
-        </ul>
-      </div>
-    </section>
-    <section style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://www.shutterstock.com/image-photo/indoor-photo-minimal-black-gold-600nw-2614768529.jpg'); 
+    <section style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/altura_web_Images/footer_img.jpeg'); 
   background-size: cover; 
   background-position: center; 
   background-attachment: fixed; 
@@ -1571,6 +1203,22 @@
       </div>
     </div>
   </footer>
+
+  <!-- Virtual Tour Modal -->
+  <div class="v-tour-modal">
+    <div class="v-tour-content">
+      <button class="v-tour-close" aria-label="Close Virtual Tour">
+        <i class="ph ph-x text-2xl"></i>
+      </button>
+
+      <div class="sketchfab-embed-wrapper w-full h-full">
+        <iframe title="Virtual Tour" frameborder="0" allowfullscreen mozallowfullscreen="true"
+          webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking
+          execution-while-out-of-viewport execution-while-not-rendered web-share src=""
+          class="v-tour-iframe w-full h-full"></iframe>
+      </div>
+    </div>
+  </div>
 
   <!-- Third-party package scripts -->
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.min.js"></script>

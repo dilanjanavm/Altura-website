@@ -498,3 +498,38 @@ AOS.init({
   PLYR VIDEO PLAYER - INITIALIZE AND CONFIGURE
 ================================================================*/
 new Plyr('#player');
+
+/*================================================================
+  VIRTUAL TOUR MODAL
+================================================================*/
+const modal = document.querySelector('.v-tour-modal');
+const closeBtn = document.querySelector('.v-tour-close');
+const galleryItems = document.querySelectorAll('.gallery-item');
+const tourIframe = document.querySelector('.v-tour-iframe');
+
+if (modal && closeBtn) {
+  galleryItems.forEach(item => {
+    item.addEventListener('click', () => {
+      const tourUrl = item.getAttribute('data-tour-url');
+      if (tourUrl && tourIframe) {
+        tourIframe.src = tourUrl;
+      }
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  closeBtn.addEventListener('click', () => {
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+    if (tourIframe) tourIframe.src = ''; // Clear src on close
+  });
+
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+      if (tourIframe) tourIframe.src = '';
+    }
+  });
+}

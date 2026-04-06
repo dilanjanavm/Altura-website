@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>360° Virtual Experience | Altura by Supreme</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #0b0b0b;
+        }
+
+        #instructions {
+            position: absolute;
+            top: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: white;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(8px);
+            padding: 12px 24px;
+            border-radius: 40px;
+            font-family: 'Inter', sans-serif;
+            pointer-events: none;
+            z-index: 100;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        #loading-screen {
+            position: absolute;
+            inset: 0;
+            background: #0b0b0b;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            transition: opacity 0.8s ease;
+        }
+
+        .loader {
+            width: 40px;
+            height: 40px;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-top-color: #ff471a;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="loading-screen">
+        <div class="loader"></div>
+    </div>
+    <div id="instructions">CLICK & DRAG TO EXPLORE THE ROOM</div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <script type="module">
+        import * as THREE from 'three';
+        import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+        let scene, camera, renderer, controls;
+
+        function init() {
+            scene = new THREE.Scene();
+            camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 10000);
+            camera.position.set(0, 0, 0.1);
+
+            renderer = new THREE.WebGLRenderer({ antialias: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(window.devicePixelRatio);
+            renderer.toneMapping = THREE.ACESFilmicToneMapping;
+            document.body.appendChild(renderer.domElement);
+
+            controls = new OrbitControls(camera, renderer.domElement);
+            controls.enableDamping = true;
+            controls.dampingFactor = 0.05;
+            controls.rotateSpeed = -0.3; // Inverted for "inside" view
+            controls.enablePan = false;
+
+            // Using the BoxGeometry approach with individual materials
+            const loader = new THREE.TextureLoader();
+            const materialArray = [];
+
+            // Path to skybox images
+            const path = '../images/altura_web_Images/web-body/room_layout/layout_01/layout_01_skybox/';
+            const images = ['https://cdn.britannica.com/70/234870-050-D4D024BB/Orange-colored-cat-yawns-displaying-teeth.jpg',
+                'https://cdn.britannica.com/70/234870-050-D4D024BB/Orange-colored-cat-yawns-displaying-teeth.jpg',
+                'https://cdn.britannica.com/70/234870-050-D4D024BB/Orange-colored-cat-yawns-displaying-teeth.jpg',
+                'https://cdn.britannica.com/70/234870-050-D4D024BB/Orange-colored-cat-yawns-displaying-teeth.jpg',
+                'https://cdn.britannica.com/70/234870-050-D4D024BB/Orange-colored-cat-yawns-displaying-teeth.jpg',
+                'https://cdn.britannica.com/70/234870-050-D4D024BB/Orange-colored-cat-yawns-displaying-teeth.jpg'
+            ];
+
+            let loadedCount = 0;
+            images.forEach((img) => {
+                const texture = loader.load(img, () => {
+                    loadedCount++;
+                    if (loadedCount === 6) hideLoader();
+                }, undefined, (err) => {
+                    console.error('Error loading texture:', img, err);
+                });
+
+                // Add material to array
+                materialArray.push(new THREE.MeshBasicMaterial({
+                    map: texture,
+                    side: THREE.BackSide
+                }));
+            });
+
+            // Create a large cube (Skybox)
+            const skyboxGeo = new THREE.BoxGeometry(5000, 5000, 5000);
+            const skybox = new THREE.Mesh(skyboxGeo, materialArray);
+            scene.add(skybox);
+
+            window.addEventListener('resize', onWindowResize);
+        }
+
+        function hideLoader() {
+            const loaderEl = document.getElementById('loading-screen');
+            if (loaderEl) {
+                loaderEl.style.opacity = '0';
+                setTimeout(() => loaderEl.style.display = 'none', 800);
+            }
+        }
+
+        function onWindowResize() {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            if (controls) controls.update();
+            if (renderer && scene && camera) renderer.render(scene, camera);
+        }
+
+        init();
+        animate();
+    </script>
+</body>
+
+</html>

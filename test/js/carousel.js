@@ -17,4 +17,25 @@ document.addEventListener("DOMContentLoaded", function () {
       },
     });
   }
+  
+  if (document.querySelector('.layoutSwiper')) {
+    const layoutSwiper = new Swiper('.layoutSwiper', {
+      loop: false,
+      speed: 800,
+      effect: 'fade',
+      fadeEffect: {
+        crossFade: true
+      },
+      navigation: {
+        nextEl: '.layout-next',
+        prevEl: '.layout-prev',
+      },
+      on: {
+        slideChange: function () {
+          const currentSlide = this.realIndex + 1;
+          document.querySelector('.current-layout-num').textContent = currentSlide.toString().padStart(2, '0');
+        }
+      }
+    });
+  }
 });
